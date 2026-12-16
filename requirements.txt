@@ -1,0 +1,4 @@
+PySide6_Essentials
+mysql-connector-python
+python-dotenv
+pytest
